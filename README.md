@@ -33,4 +33,4 @@ Corrections and suggestions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-License: CC BY 4.0. See [LICENSE](LICENSE).
+Copyright (c) 2026 Cyberius. The cheat sheets are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) — you may share and adapt them, including commercially, as long as you give appropriate credit (e.g. "Cyberius cybersecurity cheat sheets, https://github.com/cyberius-org/cybersecurity-cheat-sheets"). Full legal text: [LICENSE](LICENSE).
